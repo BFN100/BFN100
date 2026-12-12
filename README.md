@@ -1,97 +1,130 @@
-<div>
+# Hi, I'm Bianca 👋
 
-<h1>Hi, I'm Bianca 👋</h1>
+Enterprise IT professional with a background in Biomedical Sciences, Systems Analysis and Development, and Computer Programming.
 
-I work with **enterprise systems, business process optimization, and AI enablement**, with a growing focus on **Ivalua configuration and system integrations**.
+I work with **enterprise applications, ERP systems, functional configuration, business process improvement, and AI enablement**, while developing my technical skills in **SQL, ETL, APIs, and Data Analytics**.
 
-## About Me
+I enjoy understanding how systems work, investigating problems, identifying patterns, and finding practical ways to improve processes through technology.
 
-I'm an **Ivalua professional** with experience in enterprise application support, platform configuration, workflows, and business process optimization.
+## 💻 Professional Experience & Skills
 
-My background combines **functional expertise in enterprise systems** with an interest in the technical side of how systems communicate and exchange data.
+| Area | Experience |
+|------|------------|
+| Enterprise Systems | Ivalua, ERP environments, procurement and business applications |
+| Functional Configuration | System parameters, workflows, business requirements and functional solutions |
+| Business Analysis | Requirements analysis, process improvement and troubleshooting |
+| Testing & Validation | Functional testing, UAT and solution validation |
+| Artificial Intelligence | Generative AI, AI skills configuration, prompt engineering and workflow optimization |
+| Knowledge Management | Technical documentation, process standardization and knowledge sharing |
 
-I'm currently expanding my knowledge in **APIs, REST, HTTP, JSON, SQL, ETL concepts, and enterprise integration architectures**, with the goal of working at the intersection of **configuration, business processes, and integrations**.
+## 🤖 AI & Enterprise Enablement
 
-## What I Work With
+In my current role, I also serve as an AI Champion within my team, contributing to initiatives involving Generative AI, workflow improvement, testing, validation, documentation, and team adoption.
 
-* **Ivalua** — Platform configuration, workflows, business processes, and enterprise application support
-* **Business Process Optimization** — Process analysis, workflow logic, and continuous improvement
-* **Integrations** — API fundamentals, REST, HTTP, JSON, web services, and integration concepts
-* **Data & SQL** — Data analysis and querying
-* **AI & Automation** — Generative AI, prompt engineering, AI enablement, and low-code workflows
+I am particularly interested in understanding how AI can support professionals, simplify repetitive tasks, improve consistency, and create opportunities for continuous improvement.
 
-## Current Focus
+## 📚 Currently Learning
 
-I'm currently deepening my technical knowledge in:
+I am expanding my technical knowledge through structured learning, practical exercises, and personal projects.
 
-* API fundamentals and RESTful APIs
-* HTTP methods, status codes, headers, and authentication
-* API testing and exploration with Postman
-* JSON request and response structures
-* System integration architectures
-* ETL processes and data transformation
-* Enterprise Application Integration (EAI)
-* SQL and data manipulation
+### Data & Analytics
 
-My goal is to build a stronger understanding of how **enterprise systems communicate, exchange data, and support end-to-end business processes**.
+- SQL queries, JOINs and relational databases
+- Data quality and integrity
+- Data analysis and interpretation
+- Data modeling fundamentals
+- ETL processes and data transformation
 
-## AI & Enterprise Enablement
+### APIs & Integrations
 
-Alongside my work with enterprise systems, I contribute to initiatives involving **GenAI agents for Helpdesk teams**, exploring how AI can reduce repetitive tasks, minimize errors, and improve consistency through structured prompts and low-code workflows.
+- RESTful APIs
+- HTTP methods, status codes, headers and authentication
+- API testing with Postman
+- JSON request and response structures
+- Enterprise Application Integration (EAI)
+- System integration concepts
 
-I'm particularly interested in the intersection of:
+### AI & Automation
 
-**Enterprise Applications + Business Processes + Integrations + AI**
+- AI agents and workflow configuration
+- Prompt engineering and optimization
+- AI testing and validation
+- Low-code automation
+- Responsible AI adoption
 
-## Certifications & Continuous Learning
+## 🚀 Featured Projects
 
-* Ivalua L1 Fundamental Configuration
-* Ivalua L2 Configuration
-* Ivalua L3 S2C
-* Ivalua Project Release Manager (PRM) Badge
-* AskIVA (GenAI) Configurator Badge
-* Continuous learning in APIs, integrations, SQL, ETL, and AI
+### SQL JOIN Interactive Demo
 
-## Background
+An AI-assisted interactive learning project exploring how SQL JOINs can influence analytical results and business decisions.
 
-This GitHub originally started as a learning space during my academic projects, where I explored front-end, back-end fundamentals, and UI/UX concepts through coursework and personal experiments.
+The project covers:
 
-These projects helped me build foundations in:
+- INNER, LEFT, RIGHT and FULL OUTER JOINs
+- Primary Keys and Foreign Keys
+- NULL values and unmatched records
+- Data integrity
+- Business metrics and analytical interpretation
 
-* HTML, CSS, and JavaScript
-* Programming logic and system thinking
-* UI/UX and mockup creation
-* Understanding how users interact with technology
+The interactive implementation was generated by ChatGPT. I explored the code, modified the dataset, tested different scenarios, and investigated errors as part of my learning process.
 
-Today, my professional focus has evolved toward **enterprise systems, configuration, integrations, process optimization, and AI enablement**.
+[Live Demo](https://bfn100.github.io/sql-join-demo/) | [GitHub Repository](https://github.com/BFN100/sql-join-demo)
 
-This GitHub is evolving alongside that journey.
+### Structured Meeting Intelligence
 
-## 📂 What You'll Find Here
+A personal Generative AI project exploring how meeting transcripts can be transformed into structured and actionable information.
 
-As I continue learning and building, I am documenting practical exercises and experiments related to:
+The project explores:
 
-* API fundamentals and Postman
-* REST API concepts
-* Integration architectures
-* SQL and data
-* ETL and data transformation concepts
-* Ivalua and enterprise application concepts
-* AI and automation experiments
+- Prompt engineering
+- Structured JSON outputs
+- Information extraction
+- AI response consistency
+- Testing and iterative improvement
+
+[GitHub Repository](https://github.com/BFN100/Structured-Meeting-Intelligence)
+
+## 🎓 Certifications & Badges
+
+- Ivalua L1 Fundamental Configuration
+- Ivalua L2 Configuration
+- Ivalua L3 S2C
+- Ivalua Project Release Manager (PRM) Badge
+- AskIVA (GenAI) Configurator Badge
+- IVA Studio Discovery Badge
+
+## 🔬 Academic & Multidisciplinary Background
+
+My academic background combines three complementary fields:
+
+- Biomedical Sciences
+- Systems Analysis and Development
+- Computer Programming
+
+My experience in clinical and laboratory environments has also contributed to my interest in data quality, structured processes, analytical thinking, and healthcare technology.
+
+Earlier academic projects available on this GitHub reflect my learning in HTML, CSS, JavaScript, programming logic, UI/UX, and software development fundamentals.
+
+## 🌱 How I Learn
+
+I learn best by understanding how things work, asking questions, experimenting, making mistakes, and connecting technical concepts with practical business problems.
+
+I also use AI as a learning assistant to explore concepts, investigate unexpected results, and support hands-on experimentation.
+
+I value transparency about AI-assisted development and document its contribution to my projects.
+
+## 🌎 Languages
+
+- Portuguese | Native
+- English | Full Professional Proficiency
+- French | Professional Working Proficiency
+
+## 🔗 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bianca-fernandes-nascimento/)
 
 ---
 
 ### Always Learning. Always Connecting the Dots.
 
-I'm interested in understanding not only **how technology works**, but also **how different systems, processes, and people connect to create better business outcomes**.
-
-<br>
-      <a href="https://www.linkedin.com/in/bianca-fernandes-nascimento/" target="_blank">
-        <img width="130px" height="40px" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-      </a>
- <br>
-</div>
- 
-
- 
-  
+I'm interested in understanding how technology, data, business processes, and people connect to create meaningful solutions.
